@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHiASSO - Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="nav-left">
+      <a href="#" class="furniture-btn"><span>≡</span> Furniture</a>
+      <a href="#">How It Works</a>
+      <a href="#">About Us</a>
+    </div>
+
+    <a href="#" class="logo">CHiASSO</a>
+
+    <div class="nav-right">
+      <a href="#">🔍 Search</a>
+      <a href="#">My Account</a>
+      <a href="#">Cart (0)</a>
+    </div>
+
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#">Furniture</a>
+    <a href="#">How It Works</a>
+    <a href="#">About Us</a>
+    <a href="#">Search</a>
+    <a href="#">My Account</a>
+    <a href="#">Cart (0)</a>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="slides" id="slides">
+
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1400&q=80" alt="Bedroom">
+        <div class="slide-content">
+        
+        </div>
+      </div>
+
+      <div class="slide">
+              <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1400&q=80" alt="Bedroom">
+        <div class="slide-content">
+     
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1400&q=80" alt="Bedroom">
+        <div class="slide-content">
+     
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1400&q=80" alt="Bedroom">
+        <div class="slide-content">
+      
+        </div>
+      </div>
+
+    </div>
+
+    <button class="arrow arrow-left" onclick="changeSlide(-1)">&#8592;</button>
+    <button class="arrow arrow-right" onclick="changeSlide(1)">&#8594;</button>
+
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <!-- STEPS SECTION -->
+  <section class="steps-section">
+    <div class="steps-grid">
+
+      <div class="step-item">
+        <div class="step-icon">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#7b6fa0" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <p class="step-label">STEP 1</p>
+        <p class="step-desc">Select your pieces &amp; rent furniture for 3-14 or 24 months</p>
+        <a href="#" class="step-link">START SEARCH &rarr;</a>
+      </div>
+
+      <div class="step-item">
+        <div class="step-icon">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#7b6fa0" stroke-width="1.5"><rect x="1" y="10" width="22" height="10" rx="2"/><path d="M1 13h22"/><circle cx="7" cy="20" r="2"/><circle cx="17" cy="20" r="2"/><path d="M9 6h6l3 4H6z"/></svg>
+        </div>
+        <p class="step-label">STEP 2</p>
+        <p class="step-desc">Free delivery, assembly &amp; pick up within NYC. Orders within our service area outside of NYC will incur a fee</p>
+      </div>
+
+      <div class="step-item">
+        <div class="step-icon">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#7b6fa0" stroke-width="1.5"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+        </div>
+        <p class="step-label">STEP 3</p>
+        <p class="step-desc">Extend at a lower monthly rate, swap, return or buy</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPLORE FURNITURE BY ROOM -->
+   <section class="explore-section">
+    <div class="explore-header">
+      <h2 class="explore-title">EXPLORE FURNITURE BY ROOM</h2>
+      <p class="explore-sub">Transform your space with ready-to-ship style.</p>
+    </div>
+
+    <div class="room-card">
+      <div class="room-image">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80" alt="Living Room">
+      </div>
+      <div class="room-info">
+        <p class="room-brand">CHiASSO</p>
+        <h3 class="room-name">LIVING ROOM</h3>
+        <p class="room-desc">Est praesent consectetur nam ullamcorper nisl nunc auctor. Blandit proin risus id eget commodo vitae quam. Proin consectetur cursus sed a ut consectetur. Lectus arcu felis in ut donec morbi.</p>
+        <a href="#" class="room-link">VIEW PRODUCTS &rarr;</a>
+      </div>
+    </div>
+
+    <div class="room-card room-card-reverse">
+      <div class="room-image">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900&q=80" alt="Bedroom">
+      </div>
+      <div class="room-info">
+        <p class="room-brand">CHiASSO</p>
+        <h3 class="room-name">BEDROOM</h3>
+        <p class="room-desc">Create your perfect sanctuary with our curated bedroom collections. From elegant bed frames to cozy nightstands, find everything you need.</p>
+        <a href="#" class="room-link">VIEW PRODUCTS &rarr;</a>
+      </div>
+    </div> 
+
+
+
+    <!-- SHOP OUR BESTSELLERS -->
+<section class="bestsellers-section">
+  <div class="bestsellers-header">
+    <h2 class="bestsellers-title">SHOP OUR BESTSELLERS</h2>
+    <p class="bestsellers-sub">Top selling in this week</p>
+  </div>
+
+  <div class="filter-tabs">
+    <button class="tab active" onclick="filterTab(this, 'all')">ALL</button>
+    <button class="tab" onclick="filterTab(this, 'living')">LIVING ROOM</button>
+    <button class="tab" onclick="filterTab(this, 'bedroom')">BEDROOM</button>
+    <button class="tab" onclick="filterTab(this, 'office')">HOME OFFICE</button>
+  </div>
+
+  <div class="products-grid" id="productsGrid">
+    <div class="product-card" data-cat="living">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=400&q=80" alt="Chair">
+      </div>
+      <p class="product-name">HANS WEGNER CH24 WISHBONE CHAIR (SET OF 2)</p>
+      <p class="product-price">Rent for <span>$8</span>/mo</p>
+    </div>
+    <div class="product-card" data-cat="living">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=400&q=80" alt="Chair">
+      </div>
+      <p class="product-name">WIRE BASE SIDE TABLE</p>
+      <p class="product-price">Rent for <span>$4</span>/mo</p>
+    </div>
+    <div class="product-card" data-cat="bedroom">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=400&q=80" alt="Chair">
+      </div>
+      <p class="product-name">SLOANE BED</p>
+      <p class="product-price">Rent for <span>$24</span>/mo</p>
+    </div>
+    <div class="product-card" data-cat="living">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=400&q=80" alt="Chair">
+      </div>
+      <p class="product-name">THEODORUS VELVET SOFA</p>
+      <p class="product-price">Rent for <span>$32</span>/mo</p>
+    </div>
+  </div>
+</section>
+
+<!-- CHIASSO REBORN BANNER -->
+<section class="reborn-section">
+  <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1400&q=80" alt="Interior" class="reborn-bg">
+  <div class="reborn-card">
+    <p class="reborn-brand">CHiASSO</p>
+    <h2 class="reborn-title">CHIASSO REBORN...</h2>
+    <p class="reborn-desc">Chiasso was born in 1985 on Chicago's gold coast. Italian for "Buzz", we connect lovers of modern design, just like you, to the cutting edge of affordable style. Welcome to the new Chiasso.com, where the Buzz just got louder.</p>
+  </div>
+</section>
+
+<!-- our blogs -->
+ <!-- <section class="bestsellers-section">
+  <div class="bestsellers-header">
+    <h2 class="bestsellers-title">Our Blogs</h2>
+    <p class="bestsellers-sub">Top selling in this week</p>
+  </div>
+  </section> -->
+
+
+   <section class="blog-section">
+
+    <!-- Section Header -->
+    <div class="blog-header">
+      <div class="header-icon">&#9650;</div>
+      <h2 class="blog-title">OUR BLOG</h2>
+      <p class="blog-subtitle">We are writing so that you can choose the best option for yourself</p>
+    </div>
+
+    <!-- Blog Cards Grid -->
+    <div class="blog-grid">
+
+      <!-- Card 1 -->
+      <div class="blog-card">
+        <div class="card-image">
+     <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Modern Kitchen"/>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">TOP 10 REASONS YOU WILL LOVE MID-CENTURY MODERN DESIGN</h3>
+          <p class="card-excerpt">Ready to learn about all the reasons you'll love mid-century modern design? We compiled a list of the top...</p>
+          <a href="#" class="read-more">READ MORE</a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="blog-card">
+        <div class="card-image">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Modern Kitchen"/>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">WHITE GLOVE DELIVERY EASES STRESS AND PROVIDES RELIEF...</h3>
+          <p class="card-excerpt">Ready to learn about all the reasons you'll love mid-century modern design? We compiled a list of the top...</p>
+          <a href="#" class="read-more">READ MORE</a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="blog-card">
+        <div class="card-image">
+     <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Modern Kitchen"/>
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">SHOP SMART! 10 HELPFUL TIPS FOR BUYING FURNITURE ONLINE</h3>
+          <p class="card-excerpt">Ready to learn about all the reasons you'll love mid-century modern design? We compiled a list of the top...</p>
+          <a href="#" class="read-more">READ MORE</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- our reviews -->
+  </section>
+
+  <!-- our reviews -->
+ 
+<section class="reviews-section">
+  <div class="quote-icon"><span>""</span></div>
+  <h2 class="section-title">Our Reviews</h2>
+  <p class="section-subtitle">We work with love, that's why we always have good reviews</p>
+
+  <div class="cards-grid">
+
+    <div class="review-card">
+      <div class="stars">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star empty">★</span>
+      </div>
+      <p class="review-text">Loved finding your site and the quality products I need for my Interior Design firm.</p>
+      <span class="reviewer-name">Anna F.</span>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star empty">★</span>
+      </div>
+      <p class="review-text">The furniture is beautiful and reasonably priced and the website is very well organized and easy to navigate.</p>
+      <span class="reviewer-name">Rachael S.</span>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star empty">★</span>
+      </div>
+      <p class="review-text">Loved finding your site and the quality products I need for my Interior Design firm.</p>
+      <span class="reviewer-name">Anna F.</span>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star empty">★</span>
+      </div>
+      <p class="review-text">The furniture is beautiful and reasonably priced and the website is very well organized and easy to navigate.</p>
+      <span class="reviewer-name">Rachael S.</span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- footer section -->
+
+<footer class="footer">
+  <div class="footer-top">
+
+    <div class="footer-brand">
+      <p class="footer-logo">CHiASSO</p>
+      <p class="footer-contact">📞 1.222.222.222</p>
+      <p class="footer-contact">✉ xyz@gmail.com</p>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">FURNITURE</p>
+      <a href="#">Living Room</a>
+      <a href="#">Dining Room</a>
+      <a href="#">Bedroom</a>
+      <a href="#">Home Office</a>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">CHIASSO</p>
+      <a href="#">About us</a>
+      <a href="#">How it Works</a>
+      <a href="#">FAQ</a>
+      <a href="#">Privacy</a>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">JOIN OUR NEWSLETTER</p>
+      <p class="footer-newsletter-text">Enter your email to join our newsletter</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Your email">
+        <button>JOIN</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 CHIASSO. ® ALL RIGHT RESERVED</p>
+    <div class="footer-socials">
+      <a href="#">fb</a>
+      <a href="#">ig</a>
+      <a href="#">tw</a>
+      <a href="#">pt</a>
+    </div>
+  </div>
+
+</footer>
+  </section>
+
+  <script>
+    let current = 0;
+    const total = 4;
+    const slides = document.getElementById('slides');
+    const dotsContainer = document.getElementById('dots');
+
+    for (let i = 0; i < total; i++) {
+      const d = document.createElement('button');
+      d.classList.add('dot');
+      if (i === 0) d.classList.add('active');
+      d.onclick = () => goTo(i);
+      dotsContainer.appendChild(d);
+    }
+
+    function goTo(n) {
+      current = (n + total) % total;
+      slides.style.transform = `translateX(-${current * 100}%)`;
+      document.querySelectorAll('.dot').forEach((d, i) => {
+        d.classList.toggle('active', i === current);
+      });
+    }
+
+    function changeSlide(dir) { goTo(current + dir); }
+    setInterval(() => changeSlide(1), 4000);
+
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+  </script>
+
+</body>
+</html>
